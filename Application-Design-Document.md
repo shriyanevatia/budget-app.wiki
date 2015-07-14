@@ -24,7 +24,6 @@ Our user wants to understand their budget in a more granular and detailed way. T
 - Expensify
 - GoodBudget
 - HomeBudget
-- HomeBudget with Sync
 - Jumsoft Money
 - LearnVest
 - Left to Spend
