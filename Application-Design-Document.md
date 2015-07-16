@@ -22,7 +22,7 @@ Our user wants to understand their budget in a more granular and detailed way. T
 - Dollarbird (downloaded & compared)
 - Expensify (downloaded & compared)
 - GoodBudget (downloaded & compared)
-- HomeBudget [Lite] (downloaded & compared)
+- HomeBudget (Lite) (downloaded & compared)
 - Jumsoft Money
 - LearnVest (downloaded & compared)
 - Left to Spend
@@ -30,7 +30,7 @@ Our user wants to understand their budget in a more granular and detailed way. T
 - Mint (downloaded & compared)
 - MoneyBook
 - MoneyWell Express (downloaded & compared)
-- MoneyWiz 2 [Free version] (downloaded & compared) 
+- MoneyWiz 2 (Free version) (downloaded & compared) 
 - Moni (downloaded & compared)
 - Mvelopes (downloaded & compared)
 - Pennies
