@@ -15,34 +15,33 @@ This budget app is for people who want to manage their budgets on a granular sca
 Our user wants to understand their budget in a more granular and detailed way. This experience can be simulated in Excel or with a calculator and a lot of time, but this app makes it so that the only tedious action is entering transactions. From there, you get lots of detailed information in many different forms (categorized by type of transaction, time period it was spent in, and if you exceeded or stayed inside your budget). 
 
 ### Similar Apps:
-- BillGuard
+- BillGuard (downloaded & compared)
 - Budgt
-- Check
-- Concur
-- Daily Budget Original
-- Dollarbird
-- Expensify
-- GoodBudget
-- HomeBudget
+- Expenselt from Concur (downloaded & compared)
+- Daily Budget Original (downloaded & compared)
+- Dollarbird (downloaded & compared)
+- Expensify (downloaded & compared)
+- GoodBudget (downloaded & compared)
+- HomeBudget [Lite] (downloaded & compared)
 - Jumsoft Money
-- LearnVest
+- LearnVest (downloaded & compared)
 - Left to Spend
-- Level Money
-- Mint
+- Level Money (downloaded & compared)
+- Mint (downloaded & compared)
 - MoneyBook
-- MoneyWell
-- MoneyWiz2
-- Mvelopes
+- MoneyWell Express (downloaded & compared)
+- MoneyWiz 2 [Free version] (downloaded & compared) 
+- Moni (downloaded & compared)
+- Mvelopes (downloaded & compared)
 - Pennies
-- Pocket Expense
-- PocketMoney
+- Pocket Expense (downloaded & compared)
 - Spendbook
-- Spendee
+- Spendee (downloaded & compared)
 - SplashMoney
-- Unsplurge
-- Wally
-- WellSpent Free
-- YNAB
+- Unsplurge (downloaded & compared)
+- Wally (downloaded & compared)
+- WellSpent Free (downloaded & compared)
+- YNAB (downloaded & compared)
 - iReconcile
 
 ### Also look at (for components):
